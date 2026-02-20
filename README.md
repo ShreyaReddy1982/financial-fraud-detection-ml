@@ -35,13 +35,7 @@ Fraud detection datasets are typically imbalanced, making accuracy alone an unre
 
 ---
 
-## 📈 Model Performance
 
-| Model | Precision | Recall | F1 Score | ROC-AUC |
-|--------|-----------|--------|----------|---------|
-| Logistic Regression | XX | XX | XX | XX |
-| Random Forest | XX | XX | XX | XX |
-| XGBoost | XX | XX | XX | XX |
 
 **Best Model:** XGBoost  
 Optimized for high recall due to business risk considerations.
